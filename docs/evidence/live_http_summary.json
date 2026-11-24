@@ -1,0 +1,1 @@
+{"tenant":"demo","resources":{"Condition":3,"Encounter":4,"Observation":4,"Patient":4},"jobs":{"completed":2},"completed_jobs_by_source":{"erp_a":1,"erp_b":1},"note":"Synthetic dataset. Counts do not correspond to real hospital volumes."}

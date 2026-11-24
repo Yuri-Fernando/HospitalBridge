@@ -1,0 +1,724 @@
+{
+  "records": [
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0020",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000160",
+      "dt_entrada": "2026-11-05T05:20:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "finalizado",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-160",
+          "codigo_loinc": "2339-0",
+          "valor": 142.2,
+          "unidade": "mg/dL",
+          "data": "2026-11-05T05:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0022",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000162",
+      "dt_entrada": "2026-11-05T06:30:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "finalizado",
+      "cid_principal": "E11.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-162",
+          "codigo_loinc": "2339-0",
+          "valor": 101.9,
+          "unidade": "mg/dL",
+          "data": "2026-11-05T06:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0024",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000164",
+      "dt_entrada": "2026-11-05T07:40:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "E11.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-164",
+          "codigo_loinc": "8867-4",
+          "valor": 109.1,
+          "unidade": "/min",
+          "data": "2026-11-05T07:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0026",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000166",
+      "dt_entrada": "2026-11-05T08:50:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "em_andamento",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-166",
+          "codigo_loinc": "2339-0",
+          "valor": 163.3,
+          "unidade": "mg/dL",
+          "data": "2026-11-05T08:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0028",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000168",
+      "dt_entrada": "2026-11-05T10:00:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "finalizado",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-168",
+          "codigo_loinc": "8310-5",
+          "valor": 36.0,
+          "unidade": "Cel",
+          "data": "2026-11-05T10:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0030",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000170",
+      "dt_entrada": "2026-11-05T11:10:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-170",
+          "codigo_loinc": "8867-4",
+          "valor": 103.3,
+          "unidade": "/min",
+          "data": "2026-11-05T11:10:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0032",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000172",
+      "dt_entrada": "2026-11-05T12:20:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": "I10",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-172",
+          "codigo_loinc": "2339-0",
+          "valor": 136.6,
+          "unidade": "mg/dL",
+          "data": "2026-11-05T12:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0034",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000174",
+      "dt_entrada": "2026-11-05T13:30:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "I10",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-174",
+          "codigo_loinc": "2339-0",
+          "valor": 102.0,
+          "unidade": "mg/dL",
+          "data": "2026-11-05T13:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0036",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000176",
+      "dt_entrada": "2026-11-05T14:40:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-176",
+          "codigo_loinc": "8310-5",
+          "valor": 37.4,
+          "unidade": "Cel",
+          "data": "2026-11-05T14:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0038",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000178",
+      "dt_entrada": "2026-11-05T15:50:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-178",
+          "codigo_loinc": "8867-4",
+          "valor": 75.4,
+          "unidade": "/min",
+          "data": "2026-11-05T15:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0040",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000180",
+      "dt_entrada": "2026-11-05T17:00:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "finalizado",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-180",
+          "codigo_loinc": "8310-5",
+          "valor": 38.4,
+          "unidade": "Cel",
+          "data": "2026-11-05T17:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0042",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000182",
+      "dt_entrada": "2026-11-05T18:10:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "R51",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-182",
+          "codigo_loinc": "8867-4",
+          "valor": 75.7,
+          "unidade": "/min",
+          "data": "2026-11-05T18:10:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0044",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000184",
+      "dt_entrada": "2026-11-05T19:20:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-184",
+          "codigo_loinc": "2339-0",
+          "valor": 152.9,
+          "unidade": "mg/dL",
+          "data": "2026-11-05T19:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0046",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000186",
+      "dt_entrada": "2026-11-05T20:30:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-186",
+          "codigo_loinc": "8310-5",
+          "valor": 37.7,
+          "unidade": "Cel",
+          "data": "2026-11-05T20:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0048",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000188",
+      "dt_entrada": "2026-11-05T21:40:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-188",
+          "codigo_loinc": "8867-4",
+          "valor": 69.1,
+          "unidade": "/min",
+          "data": "2026-11-05T21:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0050",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000190",
+      "dt_entrada": "2026-11-05T22:50:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "I10",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-190",
+          "codigo_loinc": "8310-5",
+          "valor": 38.3,
+          "unidade": "Cel",
+          "data": "2026-11-05T22:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0052",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000192",
+      "dt_entrada": "2026-11-06T00:00:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-192",
+          "codigo_loinc": "8310-5",
+          "valor": 36.2,
+          "unidade": "Cel",
+          "data": "2026-11-06T00:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0054",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000194",
+      "dt_entrada": "2026-11-06T01:10:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-194",
+          "codigo_loinc": "8310-5",
+          "valor": 36.3,
+          "unidade": "Cel",
+          "data": "2026-11-06T01:10:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0056",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000196",
+      "dt_entrada": "2026-11-06T02:20:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-196",
+          "codigo_loinc": "8310-5",
+          "valor": 38.3,
+          "unidade": "Cel",
+          "data": "2026-11-06T02:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0058",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000198",
+      "dt_entrada": "2026-11-06T03:30:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "finalizado",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-198",
+          "codigo_loinc": "8867-4",
+          "valor": 104.9,
+          "unidade": "/min",
+          "data": "2026-11-06T03:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0060",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000200",
+      "dt_entrada": "2026-11-06T04:40:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "finalizado",
+      "cid_principal": "R51",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-200",
+          "codigo_loinc": "2339-0",
+          "valor": 83.9,
+          "unidade": "mg/dL",
+          "data": "2026-11-06T04:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0062",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000202",
+      "dt_entrada": "2026-11-06T05:50:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "finalizado",
+      "cid_principal": "E11.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-202",
+          "codigo_loinc": "8867-4",
+          "valor": 109.1,
+          "unidade": "/min",
+          "data": "2026-11-06T05:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0064",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000204",
+      "dt_entrada": "2026-11-06T07:00:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "finalizado",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-204",
+          "codigo_loinc": "8867-4",
+          "valor": 93.9,
+          "unidade": "/min",
+          "data": "2026-11-06T07:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0066",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000206",
+      "dt_entrada": "2026-11-06T08:10:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-206",
+          "codigo_loinc": "8867-4",
+          "valor": 91.4,
+          "unidade": "/min",
+          "data": "2026-11-06T08:10:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0068",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000208",
+      "dt_entrada": "2026-11-06T09:20:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "I10",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-208",
+          "codigo_loinc": "8867-4",
+          "valor": 94.7,
+          "unidade": "/min",
+          "data": "2026-11-06T09:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0000",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000210",
+      "dt_entrada": "2026-11-06T10:30:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-210",
+          "codigo_loinc": "8867-4",
+          "valor": 98.4,
+          "unidade": "/min",
+          "data": "2026-11-06T10:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0002",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000212",
+      "dt_entrada": "2026-11-06T11:40:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-212",
+          "codigo_loinc": "8867-4",
+          "valor": 107.5,
+          "unidade": "/min",
+          "data": "2026-11-06T11:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0004",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000214",
+      "dt_entrada": "2026-11-06T12:50:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "em_andamento",
+      "cid_principal": null,
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-214",
+          "codigo_loinc": "8867-4",
+          "valor": 87.1,
+          "unidade": "/min",
+          "data": "2026-11-06T12:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0006",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000216",
+      "dt_entrada": "2026-11-06T14:00:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "R51",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-216",
+          "codigo_loinc": "2339-0",
+          "valor": 122.8,
+          "unidade": "mg/dL",
+          "data": "2026-11-06T14:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0008",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000218",
+      "dt_entrada": "2026-11-06T15:10:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "R51",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-218",
+          "codigo_loinc": "8867-4",
+          "valor": 83.6,
+          "unidade": "/min",
+          "data": "2026-11-06T15:10:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0010",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000220",
+      "dt_entrada": "2026-11-06T16:20:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "I10",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-220",
+          "codigo_loinc": "2339-0",
+          "valor": 158.1,
+          "unidade": "mg/dL",
+          "data": "2026-11-06T16:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0012",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000222",
+      "dt_entrada": "2026-11-06T17:30:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "finalizado",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-222",
+          "codigo_loinc": "8867-4",
+          "valor": 91.4,
+          "unidade": "/min",
+          "data": "2026-11-06T17:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0014",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000224",
+      "dt_entrada": "2026-11-06T18:40:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "Z00.0",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-224",
+          "codigo_loinc": "8310-5",
+          "valor": 36.9,
+          "unidade": "Cel",
+          "data": "2026-11-06T18:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0016",
+      "sexo": "F",
+      "id_atendimento": "SYN-ERP_A-ENC-000226",
+      "dt_entrada": "2026-11-06T19:50:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-226",
+          "codigo_loinc": "8310-5",
+          "valor": 37.4,
+          "unidade": "Cel",
+          "data": "2026-11-06T19:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0018",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000228",
+      "dt_entrada": "2026-11-06T21:00:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-228",
+          "codigo_loinc": "8867-4",
+          "valor": 104.1,
+          "unidade": "/min",
+          "data": "2026-11-06T21:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0020",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000230",
+      "dt_entrada": "2026-11-06T22:10:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": "R51",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-230",
+          "codigo_loinc": "8310-5",
+          "valor": 37.1,
+          "unidade": "Cel",
+          "data": "2026-11-06T22:10:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0022",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000232",
+      "dt_entrada": "2026-11-06T23:20:00-03:00",
+      "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado",
+      "cid_principal": "I10",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-232",
+          "codigo_loinc": "8867-4",
+          "valor": 98.9,
+          "unidade": "/min",
+          "data": "2026-11-06T23:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0024",
+      "sexo": "M",
+      "id_atendimento": "SYN-ERP_A-ENC-000234",
+      "dt_entrada": "2026-11-07T00:30:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "E11.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-234",
+          "codigo_loinc": "8867-4",
+          "valor": 99.0,
+          "unidade": "/min",
+          "data": "2026-11-07T00:30:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0026",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000236",
+      "dt_entrada": "2026-11-07T01:40:00-03:00",
+      "tipo_atendimento": "IMP",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "J06.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-236",
+          "codigo_loinc": "8867-4",
+          "valor": 82.8,
+          "unidade": "/min",
+          "data": "2026-11-07T01:40:00-03:00"
+        }
+      ]
+    },
+    {
+      "id_paciente": "SYN-ERP_A-PAT-0028",
+      "sexo": "U",
+      "id_atendimento": "SYN-ERP_A-ENC-000238",
+      "dt_entrada": "2026-11-07T02:50:00-03:00",
+      "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento",
+      "cid_principal": "E11.9",
+      "observacoes": [
+        {
+          "id": "SYN-A-OBS-238",
+          "codigo_loinc": "8867-4",
+          "valor": 65.3,
+          "unidade": "/min",
+          "data": "2026-11-07T02:50:00-03:00"
+        }
+      ]
+    }
+  ]
+}

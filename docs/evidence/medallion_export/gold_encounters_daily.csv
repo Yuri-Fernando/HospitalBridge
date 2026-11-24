@@ -1,0 +1,5 @@
+date,encounter_class,source,count
+2026-11-19,IMP,erp_b,1
+2026-11-20,AMB,erp_a,1
+2026-11-20,AMB,erp_b,1
+2026-11-20,EMER,erp_a,1

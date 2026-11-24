@@ -1,0 +1,42 @@
+{
+  "tenant": "demo",
+  "resources": {
+    "Condition": 193,
+    "Encounter": 244,
+    "Observation": 244,
+    "Patient": 74
+  },
+  "jobs": {
+    "completed": 6,
+    "quarantined": 1
+  },
+  "completed_jobs_by_source": {
+    "erp_a": 3,
+    "erp_b": 3
+  },
+  "reconciliation_by_source": {
+    "erp_a": {
+      "accepted_records": 122,
+      "quarantined_records": 2,
+      "resource_writes": 463,
+      "distinct_encounters": 122
+    },
+    "erp_b": {
+      "accepted_records": 122,
+      "quarantined_records": 0,
+      "resource_writes": 462,
+      "distinct_encounters": 122
+    }
+  },
+  "note": "Synthetic dataset. Counts do not correspond to real hospital volumes.",
+  "checks": {
+    "simultaneous_http_requests_one_job": 6,
+    "changed_payload_status": 409,
+    "quarantined_payload_status": 422,
+    "generated_batch_totals": {
+      "jobs": 4,
+      "records": 240,
+      "resources_written": 910
+    }
+  }
+}

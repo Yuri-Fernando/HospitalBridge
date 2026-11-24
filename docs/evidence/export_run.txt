@@ -1,0 +1,7 @@
+{
+  "tenant": "demo",
+  "jobs": 2,
+  "resources": 15,
+  "encounters": 4,
+  "groups": 4
+}

@@ -1,0 +1,19 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.pyc
+.venv/
+.env
+*.db
+*.sqlite*
+artifacts/
+exports/
+dist/
+build/
+.dist/
+*.egg-info/
+
+# Local provenance and unpublished notes
+/docs/archive/

@@ -1,0 +1,10 @@
+{
+  "info": {"name": "HospitalBridge - Synthetic POC", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "variable": [{"key":"baseUrl", "value":"http://127.0.0.1:8000"}, {"key":"readerKey", "value":"demo-reader-key"}, {"key":"ingestKey", "value":"demo-ingest-key"}],
+  "item": [
+    {"name":"Health", "request":{"method":"GET","url":"{{baseUrl}}/healthz"}},
+    {"name":"FHIR Capability", "request":{"method":"GET","header":[{"key":"Authorization","value":"Bearer {{readerKey}}"}],"url":"{{baseUrl}}/fhir/metadata"}},
+    {"name":"Analytics Summary", "request":{"method":"GET","header":[{"key":"Authorization","value":"Bearer {{readerKey}}"}],"url":"{{baseUrl}}/api/v1/analytics/summary"}},
+    {"name":"Ingest ERP A", "request":{"method":"POST", "header":[{"key":"Authorization","value":"Bearer {{ingestKey}}"},{"key":"Content-Type","value":"application/json"},{"key":"Idempotency-Key","value":"postman-erp-a-v1"}],"body":{"mode":"raw","raw":"{\"records\":[{\"id_paciente\":\"SYN-POSTMAN-1\",\"sexo\":\"U\",\"id_atendimento\":\"SYN-ENC-PM-1\",\"dt_entrada\":\"2026-11-20T09:00:00-03:00\",\"observacoes\":[]}]}","options":{"raw":{"language":"json"}}},"url":"{{baseUrl}}/api/v1/ingest/erp_a"}}
+  ]
+}

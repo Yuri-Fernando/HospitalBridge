@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HospitalBridge | Operação</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0b1322; color: #edf3ff; }
+    body { max-width: 1080px; margin: 2rem auto; padding: 0 1rem; }
+    h1 { font-size: 2rem; margin-bottom: .25rem; }
+    h2 { font-size: 1.25rem; margin: 0 0 1rem; }
+    p { color: #b6c6db; }
+    section, form { background: #152137; border: 1px solid #314963; border-radius: .75rem; padding: 1.25rem; margin: 1rem 0; }
+    label { display: block; margin-bottom: .5rem; font-weight: 600; }
+    input, button { font: inherit; border-radius: .4rem; padding: .65rem .85rem; }
+    input { background: #0c1627; color: white; border: 1px solid #657a96; min-width: 0; flex: 1 1 15rem; }
+    button { background: #91c6ff; color: #0b1322; border: 0; cursor: pointer; font-weight: 700; }
+    button:disabled { opacity: .65; cursor: wait; }
+    :focus-visible { outline: 2px solid #c5e1ff; outline-offset: 3px; }
+    .controls { display: flex; flex-wrap: wrap; gap: .6rem; max-width: 36rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .6rem; margin: 0; }
+    .metric { background: #101b2e; border-radius: .5rem; padding: 1rem; }
+    dt { color: #b6c6db; }
+    dd { margin: .25rem 0 0; font-size: 1.7rem; font-weight: 700; color: #91c6ff; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { text-align: left; padding: .7rem; border-bottom: 1px solid #314963; }
+    td { font-variant-numeric: tabular-nums; }
+    #status { margin-bottom: 0; min-height: 1.5em; }
+    .error { color: #ffb9af; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HospitalBridge</h1>
+    <p>Painel de integração hospitalar com dados sintéticos.</p>
+  </header>
+  <main>
+    <form id="lookup">
+      <label for="key">Chave de consulta</label>
+      <div class="controls">
+        <input id="key" type="password" autocomplete="off" spellcheck="false"
+               placeholder="demo-reader-key" required>
+        <button id="load">Carregar indicadores</button>
+      </div>
+      <p id="status" role="status">Use uma chave com papel reader ou admin.</p>
+    </form>
+    <div id="results" hidden>
+      <p>Instituição <strong id="tenant"></strong></p>
+      <section>
+        <h2>Recursos FHIR persistidos</h2>
+        <dl class="grid" id="metrics"></dl>
+      </section>
+      <section>
+        <h2>Lotes de integração</h2>
+        <dl class="grid" id="jobs"></dl>
+      </section>
+      <section>
+        <h2>Reconciliação por origem</h2>
+        <p>Atualizações podem gerar mais gravações que recursos distintos.</p>
+        <p id="empty" hidden>Nenhum lote recebido.</p>
+        <div class="table-wrap" id="reconciliation" role="region"
+             aria-label="Reconciliação por origem" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Origem</th>
+                <th scope="col">Registros aceitos</th>
+                <th scope="col">Registros em quarentena</th>
+                <th scope="col">Gravações FHIR</th>
+                <th scope="col">Atendimentos distintos</th>
+              </tr>
+            </thead>
+            <tbody id="sources"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const byId = (id) => document.getElementById(id);
+    const format = new Intl.NumberFormat('pt-BR');
+    function renderMetrics(target, labels, counts) {
+      target.replaceChildren(...Object.entries(labels).map(([key, name]) => {
+        const item = document.createElement('div');
+        item.className = 'metric';
+        const title = document.createElement('dt');
+        title.textContent = name;
+        const value = document.createElement('dd');
+        value.textContent = format.format(counts[key] ?? 0);
+        item.append(title, value);
+        return item;
+      }));
+    }
+    function renderSources(sources) {
+      const entries = Object.entries(sources).sort(([a], [b]) => a.localeCompare(b));
+      byId('empty').hidden = entries.length > 0;
+      byId('reconciliation').hidden = entries.length === 0;
+      byId('sources').replaceChildren(...entries.map(([source, data]) => {
+        const row = document.createElement('tr');
+        const label = document.createElement('th');
+        label.scope = 'row';
+        label.textContent = source;
+        row.append(label);
+        for (const count of [data.accepted_records, data.quarantined_records,
+                             data.resource_writes, data.distinct_encounters]) {
+          row.insertCell().textContent = format.format(count);
+        }
+        return row;
+      }));
+    }
+    byId('lookup').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const input = byId('key');
+      const key = input.value.trim();
+      input.value = '';
+      const status = byId('status');
+      status.classList.remove('error');
+      status.textContent = 'Consultando…';
+      byId('load').disabled = true;
+      byId('results').hidden = true;
+      try {
+        const response = await fetch('/api/v1/analytics/summary', {
+          headers: { Authorization: 'Bearer ' + key }, cache: 'no-store'
+        });
+        if (response.status === 401) throw new Error('Chave inválida.');
+        if (response.status === 403) throw new Error('Esta chave não permite consultar indicadores.');
+        if (!response.ok) throw new Error('Falha na consulta. Tente novamente.');
+        const data = await response.json();
+        byId('tenant').textContent = data.tenant;
+        renderMetrics(byId('metrics'), {
+          Patient: 'Pacientes', Encounter: 'Atendimentos',
+          Observation: 'Observações', Condition: 'Condições'
+        }, data.resources);
+        renderMetrics(byId('jobs'), { completed: 'Concluídos', quarantined: 'Em quarentena' }, data.jobs);
+        renderSources(data.reconciliation_by_source ?? {});
+        byId('results').hidden = false;
+        status.textContent = 'Indicadores atualizados.';
+      } catch (error) {
+        status.classList.add('error');
+        status.textContent = error instanceof TypeError ? 'API indisponível.' : error.message;
+        input.focus();
+      } finally {
+        byId('load').disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

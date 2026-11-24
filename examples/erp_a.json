@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "id_paciente": "SYN-A-1001", "sexo": "F", "id_atendimento": "A-ENC-2001",
+      "dt_entrada": "2026-11-20T09:15:00-03:00", "tipo_atendimento": "AMB",
+      "status_atendimento": "finalizado", "cid_principal": "J06.9",
+      "observacoes": [
+        {"id": "A-OBS-1", "codigo_loinc": "8867-4", "valor": 78, "unidade": "/min", "data": "2026-11-20T09:20:00-03:00"},
+        {"id": "A-OBS-2", "codigo_loinc": "8310-5", "valor": 36.7, "unidade": "Cel", "data": "2026-11-20T09:21:00-03:00"}
+      ]
+    },
+    {
+      "id_paciente": "SYN-A-1002", "sexo": "M", "id_atendimento": "A-ENC-2002",
+      "dt_entrada": "2026-11-20T11:05:00-03:00", "tipo_atendimento": "EMER",
+      "status_atendimento": "em_andamento", "cid_principal": "R51",
+      "observacoes": [{"id": "A-OBS-3", "codigo_loinc": "8867-4", "valor": 96, "unidade": "/min", "data": "2026-11-20T11:08:00-03:00"}]
+    }
+  ]
+}

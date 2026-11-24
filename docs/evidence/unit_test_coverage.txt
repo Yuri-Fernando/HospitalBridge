@@ -1,0 +1,16 @@
+............................................                             [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name                                    Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------
+src/hospitalbridge/__init__.py              0      0   100%
+src/hospitalbridge/app.py                 158      2    99%   173, 194
+src/hospitalbridge/config.py               34      2    94%   18, 26
+src/hospitalbridge/database.py             54      0   100%
+src/hospitalbridge/mapping_catalog.py       1      0   100%
+src/hospitalbridge/schemas.py              61      0   100%
+src/hospitalbridge/security.py             24      1    96%   29
+src/hospitalbridge/transform.py            32      0   100%
+---------------------------------------------------------------------
+TOTAL                                     364      5    99%

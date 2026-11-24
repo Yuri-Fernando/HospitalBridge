@@ -1,0 +1,6 @@
+{"job_id": "359a2248-3402-4260-a83a-b1edb5d8df39", "source": "erp_a", "status": "completed", "received": 2, "resources_written": 9, "created_at": "2026-11-23T20:36:20.292739"}
+{"job_id": "3baf7510-95f3-41e2-a9dd-496288f0abbd", "source": "erp_a", "status": "completed", "received": 40, "resources_written": 153, "created_at": "2026-11-23T20:37:57.104149"}
+{"job_id": "525b1a6f-97f1-4162-aefb-ff2cb83113bb", "source": "erp_b", "status": "completed", "received": 2, "resources_written": 6, "created_at": "2026-11-23T20:36:20.305442"}
+{"job_id": "9875e343-26e4-4e25-8cdd-d793fd1d12f5", "source": "erp_a", "status": "completed", "received": 80, "resources_written": 301, "created_at": "2026-11-23T20:37:57.012179"}
+{"job_id": "ad86cd08-2e40-4ca0-bc9d-cb4bc6fe2bde", "source": "erp_b", "status": "completed", "received": 40, "resources_written": 151, "created_at": "2026-11-23T20:37:57.251183"}
+{"job_id": "d1ba6592-e29e-4c7c-ac33-ba8ddd0d4146", "source": "erp_b", "status": "completed", "received": 80, "resources_written": 305, "created_at": "2026-11-23T20:37:57.158473"}

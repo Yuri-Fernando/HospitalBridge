@@ -1,0 +1,44 @@
+x-api-environment: &api-environment
+  HB_ENV: demo
+  HB_DATABASE_URL: postgresql+psycopg://hb:${HB_POSTGRES_PASSWORD:-local-demo-only}@db:5432/hospitalbridge
+  HB_PSEUDONYM_SECRET: ${HB_PSEUDONYM_SECRET:-DEMO-ONLY-CHANGE-THIS-SECRET-NEVER-USE-IN-PRODUCTION}
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: hospitalbridge
+      POSTGRES_USER: hb
+      POSTGRES_PASSWORD: ${HB_POSTGRES_PASSWORD:-local-demo-only}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "hb", "-d", "hospitalbridge"]
+      interval: 3s
+      timeout: 3s
+      start_period: 60s
+      retries: 15
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+  migrate:
+    build: .
+    image: hospitalbridge-demo:local
+    environment: *api-environment
+    command: ["python", "-m", "hospitalbridge.migrate"]
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    image: hospitalbridge-demo:local
+    pull_policy: never
+    environment: *api-environment
+    ports: ["127.0.0.1:${HB_PORT:-8000}:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/healthz', timeout=2).close()"
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  pgdata:

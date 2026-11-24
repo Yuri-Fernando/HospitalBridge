@@ -1,0 +1,16 @@
+.git
+.venv
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.coverage
+build
+dist
+docs
+examples
+tests
+artifacts
+exports
+.env
+*.db
+*.sqlite*

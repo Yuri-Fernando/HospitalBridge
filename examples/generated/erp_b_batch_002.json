@@ -1,0 +1,724 @@
+{
+  "records": [
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0021",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000161",
+      "data_admissao": "2026-11-05T05:55:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "aberto",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-161",
+          "loinc": "8310-5",
+          "resultado": 38.3,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-05T05:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0023",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000163",
+      "data_admissao": "2026-11-05T07:05:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-163",
+          "loinc": "2339-0",
+          "resultado": 118.6,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-05T07:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0025",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000165",
+      "data_admissao": "2026-11-05T08:15:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-165",
+          "loinc": "8867-4",
+          "resultado": 79.3,
+          "unidade": "/min",
+          "coletado_em": "2026-11-05T08:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0027",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000167",
+      "data_admissao": "2026-11-05T09:25:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "Z00.0",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-167",
+          "loinc": "2339-0",
+          "resultado": 104.9,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-05T09:25:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0029",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000169",
+      "data_admissao": "2026-11-05T10:35:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-169",
+          "loinc": "8310-5",
+          "resultado": 38.0,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-05T10:35:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0031",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000171",
+      "data_admissao": "2026-11-05T11:45:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "aberto",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-171",
+          "loinc": "2339-0",
+          "resultado": 154.9,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-05T11:45:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0033",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000173",
+      "data_admissao": "2026-11-05T12:55:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-173",
+          "loinc": "8867-4",
+          "resultado": 99.2,
+          "unidade": "/min",
+          "coletado_em": "2026-11-05T12:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0035",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000175",
+      "data_admissao": "2026-11-05T14:05:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "aberto",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-175",
+          "loinc": "8310-5",
+          "resultado": 36.9,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-05T14:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0037",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000177",
+      "data_admissao": "2026-11-05T15:15:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-177",
+          "loinc": "2339-0",
+          "resultado": 153.4,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-05T15:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0039",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000179",
+      "data_admissao": "2026-11-05T16:25:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": "E11.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-179",
+          "loinc": "2339-0",
+          "resultado": 75.8,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-05T16:25:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0041",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000181",
+      "data_admissao": "2026-11-05T17:35:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-181",
+          "loinc": "8310-5",
+          "resultado": 37.1,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-05T17:35:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0043",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000183",
+      "data_admissao": "2026-11-05T18:45:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-183",
+          "loinc": "8310-5",
+          "resultado": 36.1,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-05T18:45:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0045",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000185",
+      "data_admissao": "2026-11-05T19:55:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "aberto",
+      "codigo_diagnostico": "E11.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-185",
+          "loinc": "8867-4",
+          "resultado": 92.3,
+          "unidade": "/min",
+          "coletado_em": "2026-11-05T19:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0047",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000187",
+      "data_admissao": "2026-11-05T21:05:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-187",
+          "loinc": "2339-0",
+          "resultado": 78.5,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-05T21:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0049",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000189",
+      "data_admissao": "2026-11-05T22:15:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": "I10",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-189",
+          "loinc": "8867-4",
+          "resultado": 70.9,
+          "unidade": "/min",
+          "coletado_em": "2026-11-05T22:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0051",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000191",
+      "data_admissao": "2026-11-05T23:25:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-191",
+          "loinc": "8310-5",
+          "resultado": 38.4,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-05T23:25:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0053",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000193",
+      "data_admissao": "2026-11-06T00:35:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "aberto",
+      "codigo_diagnostico": "Z00.0",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-193",
+          "loinc": "8867-4",
+          "resultado": 85.5,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T00:35:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0055",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000195",
+      "data_admissao": "2026-11-06T01:45:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "Z00.0",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-195",
+          "loinc": "2339-0",
+          "resultado": 104.5,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-06T01:45:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0057",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000197",
+      "data_admissao": "2026-11-06T02:55:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "I10",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-197",
+          "loinc": "8867-4",
+          "resultado": 107.6,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T02:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0059",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000199",
+      "data_admissao": "2026-11-06T04:05:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "aberto",
+      "codigo_diagnostico": "E11.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-199",
+          "loinc": "2339-0",
+          "resultado": 160.4,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-06T04:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0061",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000201",
+      "data_admissao": "2026-11-06T05:15:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "aberto",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-201",
+          "loinc": "2339-0",
+          "resultado": 108.3,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-06T05:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0063",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000203",
+      "data_admissao": "2026-11-06T06:25:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "concluido",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-203",
+          "loinc": "8310-5",
+          "resultado": 36.5,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-06T06:25:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0065",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000205",
+      "data_admissao": "2026-11-06T07:35:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "E11.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-205",
+          "loinc": "8867-4",
+          "resultado": 109.5,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T07:35:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0067",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000207",
+      "data_admissao": "2026-11-06T08:45:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "concluido",
+      "codigo_diagnostico": "Z00.0",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-207",
+          "loinc": "8867-4",
+          "resultado": 77.5,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T08:45:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0069",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000209",
+      "data_admissao": "2026-11-06T09:55:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "E11.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-209",
+          "loinc": "8867-4",
+          "resultado": 91.5,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T09:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0001",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000211",
+      "data_admissao": "2026-11-06T11:05:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-211",
+          "loinc": "8310-5",
+          "resultado": 37.9,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-06T11:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0003",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000213",
+      "data_admissao": "2026-11-06T12:15:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-213",
+          "loinc": "8867-4",
+          "resultado": 67.7,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T12:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0005",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000215",
+      "data_admissao": "2026-11-06T13:25:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "E11.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-215",
+          "loinc": "2339-0",
+          "resultado": 88.4,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-06T13:25:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0007",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000217",
+      "data_admissao": "2026-11-06T14:35:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-217",
+          "loinc": "8867-4",
+          "resultado": 103.4,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T14:35:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0009",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000219",
+      "data_admissao": "2026-11-06T15:45:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "aberto",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-219",
+          "loinc": "8867-4",
+          "resultado": 79.1,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T15:45:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0011",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000221",
+      "data_admissao": "2026-11-06T16:55:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-221",
+          "loinc": "8310-5",
+          "resultado": 36.2,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-06T16:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0013",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000223",
+      "data_admissao": "2026-11-06T18:05:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "concluido",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-223",
+          "loinc": "8310-5",
+          "resultado": 38.2,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-06T18:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0015",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000225",
+      "data_admissao": "2026-11-06T19:15:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-225",
+          "loinc": "8310-5",
+          "resultado": 36.6,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-06T19:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0017",
+      "sexo": "F",
+      "nr_atendimento": "SYN-ERP_B-ENC-000227",
+      "data_admissao": "2026-11-06T20:25:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "aberto",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-227",
+          "loinc": "8867-4",
+          "resultado": 77.3,
+          "unidade": "/min",
+          "coletado_em": "2026-11-06T20:25:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0019",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000229",
+      "data_admissao": "2026-11-06T21:35:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "I10",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-229",
+          "loinc": "2339-0",
+          "resultado": 132.0,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-06T21:35:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0021",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000231",
+      "data_admissao": "2026-11-06T22:45:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": null,
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-231",
+          "loinc": "8310-5",
+          "resultado": 37.9,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-06T22:45:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0023",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000233",
+      "data_admissao": "2026-11-06T23:55:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "aberto",
+      "codigo_diagnostico": "R51",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-233",
+          "loinc": "2339-0",
+          "resultado": 113.2,
+          "unidade": "mg/dL",
+          "coletado_em": "2026-11-06T23:55:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0025",
+      "sexo": "U",
+      "nr_atendimento": "SYN-ERP_B-ENC-000235",
+      "data_admissao": "2026-11-07T01:05:00-03:00",
+      "tp_atendimento": "EMER",
+      "situacao": "aberto",
+      "codigo_diagnostico": "J06.9",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-235",
+          "loinc": "8310-5",
+          "resultado": 37.7,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-07T01:05:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0027",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000237",
+      "data_admissao": "2026-11-07T02:15:00-03:00",
+      "tp_atendimento": "AMB",
+      "situacao": "concluido",
+      "codigo_diagnostico": "I10",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-237",
+          "loinc": "8310-5",
+          "resultado": 38.4,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-07T02:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "cd_pessoa": "SYN-ERP_B-PAT-0029",
+      "sexo": "M",
+      "nr_atendimento": "SYN-ERP_B-ENC-000239",
+      "data_admissao": "2026-11-07T03:25:00-03:00",
+      "tp_atendimento": "IMP",
+      "situacao": "concluido",
+      "codigo_diagnostico": "I10",
+      "medidas": [
+        {
+          "id_medida": "SYN-B-OBS-239",
+          "loinc": "8310-5",
+          "resultado": 37.3,
+          "unidade": "Cel",
+          "coletado_em": "2026-11-07T03:25:00-03:00"
+        }
+      ]
+    }
+  ]
+}

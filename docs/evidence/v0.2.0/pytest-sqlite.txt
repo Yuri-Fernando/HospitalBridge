@@ -1,0 +1,24 @@
+............................................................             [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.10.8-final-0 _______________
+
+Name                                                     Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------------
+src\hospitalbridge\__init__.py                               0      0   100%
+src\hospitalbridge\app.py                                  190      4    98%   105-106, 197, 218
+src\hospitalbridge\config.py                                40      3    92%   27, 31, 38
+src\hospitalbridge\database.py                              66      2    97%   70, 72
+src\hospitalbridge\ingestion_store.py                       23      1    96%   51
+src\hospitalbridge\mapping_catalog.py                        1      0   100%
+src\hospitalbridge\migrate.py                               36     11    69%   38-48, 52
+src\hospitalbridge\migrations\__init__.py                    0      0   100%
+src\hospitalbridge\migrations\env.py                         6      6     0%   2-9
+src\hospitalbridge\migrations\versions\0001_initial.py      32     32     0%   2-87
+src\hospitalbridge\migrations\versions\__init__.py           0      0   100%
+src\hospitalbridge\request_limits.py                        19      0   100%
+src\hospitalbridge\schemas.py                               61      0   100%
+src\hospitalbridge\security.py                              25      1    96%   30
+src\hospitalbridge\transform.py                             32      0   100%
+--------------------------------------------------------------------------------------
+TOTAL                                                      531     60    89%
+60 passed in 23.26s

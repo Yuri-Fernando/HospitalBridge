@@ -1,0 +1,6 @@
+{
+  "dataset": "handcrafted-random-generator-synthetic-only-not-synthea",
+  "count": 240,
+  "seed": 42,
+  "batch_files": 4
+}

@@ -1,0 +1,2 @@
+erp_a {'job_id': '359a2248-3402-4260-a83a-b1edb5d8df39', 'status': 'completed', 'received': 2, 'resources_written': 9, 'error_code': None}
+erp_b {'job_id': '525b1a6f-97f1-4162-aefb-ff2cb83113bb', 'status': 'completed', 'received': 2, 'resources_written': 6, 'error_code': None}

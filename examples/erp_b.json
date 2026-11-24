@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "cd_pessoa": "SYN-B-101", "sexo": "F", "nr_atendimento": "B-5001",
+      "data_admissao": "2026-11-19T18:30:00-03:00", "tp_atendimento": "IMP",
+      "situacao": "concluido", "codigo_diagnostico": "I10",
+      "medidas": [{"id_medida": "B-OBS-1", "loinc": "8867-4", "resultado": 82, "unidade": "/min", "coletado_em": "2026-11-19T18:35:00-03:00"}]
+    },
+    {
+      "cd_pessoa": "SYN-B-102", "sexo": "U", "nr_atendimento": "B-5002",
+      "data_admissao": "2026-11-20T08:45:00-03:00", "tp_atendimento": "AMB",
+      "situacao": "aberto", "codigo_diagnostico": null, "medidas": []
+    }
+  ]
+}

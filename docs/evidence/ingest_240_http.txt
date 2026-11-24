@@ -1,0 +1,5 @@
+erp_a_batch_001.json completed 80 301
+erp_a_batch_002.json completed 40 153
+erp_b_batch_001.json completed 80 305
+erp_b_batch_002.json completed 40 151
+TOTAL {"jobs": 4, "records": 240, "resources_written": 910}

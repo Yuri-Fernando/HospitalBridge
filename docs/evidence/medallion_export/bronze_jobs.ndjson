@@ -1,0 +1,2 @@
+{"job_id": "359a2248-3402-4260-a83a-b1edb5d8df39", "source": "erp_a", "status": "completed", "received": 2, "resources_written": 9, "created_at": "2026-11-23T20:36:20.292739"}
+{"job_id": "525b1a6f-97f1-4162-aefb-ff2cb83113bb", "source": "erp_b", "status": "completed", "received": 2, "resources_written": 6, "created_at": "2026-11-23T20:36:20.305442"}
