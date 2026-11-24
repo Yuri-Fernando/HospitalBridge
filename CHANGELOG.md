@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Made the Ruff rules explicit across runners and updated the GitHub Actions runtime.
+
 ## v0.2.0
 
 - Organized the executable project at the repository root and documented the architecture, local demo and verification evidence.
