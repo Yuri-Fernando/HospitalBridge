@@ -307,10 +307,19 @@ A combinação de instituição e origem define o escopo das identidades e das m
 | [BuildingEdge BMS Lab](https://github.com/Yuri-Fernando/BuildingEdge-BMS-Lab) | Integração de fontes e observabilidade operacional |
 | [SIGTP Smart City](https://github.com/Yuri-Fernando/SIGTP-Smart-City) | Dados sintéticos, indicadores e validação reproduzível |
 
+---
+
 ## 🤖 Autor
 
-**Yuri Fernando Dubbern** · [GitHub](https://github.com/Yuri-Fernando) · [LinkedIn](https://www.linkedin.com/in/yuridubbern)
+**Yuri Fernando Dubbern**
+
+Engenharia Elétrica · Ciência da Computação · Inteligência Artificial ·
+Sistemas Embarcados · Projeto de Hardware · Pesquisa e Desenvolvimento
+
+[LinkedIn](https://www.linkedin.com/in/yuridubbern) · [GitHub](https://github.com/Yuri-Fernando) · [Lattes](http://lattes.cnpq.br/7151392692642166) · [Linktree](https://linktr.ee/yuri.f.dubbern)
+
+---
 
 ## Licença
 
-Distribuído sob a licença [MIT](LICENSE).
+MIT — ver [LICENSE](LICENSE).
