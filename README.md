@@ -9,7 +9,7 @@
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2563eb)](LICENSE)
 
 <p align="center">
-  <a href="docs/evidence/v0.2.0/dashboard.png"><img src="docs/evidence/v0.2.0/dashboard.png" width="88%" alt="Painel HospitalBridge com inventário FHIR, lotes de integração e reconciliação por origem ERP"></a>
+  <a href="docs/evidence/v0.2.0/dashboard.png"><img src="docs/evidence/v0.2.0/dashboard.png" width="100%" alt="Painel HospitalBridge com inventário FHIR, lotes de integração e reconciliação por origem ERP"></a>
   <br>
   <em>Captura do painel local no Microsoft Edge, com indicadores de lotes sintéticos dos dois ERPs fictícios.</em>
 </p>
