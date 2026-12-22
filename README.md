@@ -257,20 +257,20 @@ A exportação do exemplo lê o SQLite configurado localmente. Para exportar de 
 
 ```text
 HospitalBridge/
-├── .github/workflows/   # SQLite em Windows e Linux e PostgreSQL em Linux
-├── analytics/           # Processamento opcional em PySpark
-├── docs/                # Arquitetura, roadmap, runbook e evidências
-├── examples/            # Fixtures e lotes de exemplo
-├── loadtest/            # Roteiro de carga k6
-├── postman/             # Coleção de requisições
-├── scripts/             # Carga, geração, ingestão, conversão e exportação
-├── sql/                 # Consultas PostgreSQL de reconciliação e qualidade
-├── src/hospitalbridge/  # API, contratos, segurança, migrações e painel
-├── tests/               # Suítes de contratos e integração
-├── compose.yaml
-├── Dockerfile
-└── pyproject.toml
+├── src/hospitalbridge/     # API, contratos, segurança, migrações e painel
+├── tests/                  # suítes de contratos e integração
+├── scripts/                # carga, geração, ingestão, conversão e exportação
+├── sql/                    # consultas PostgreSQL de reconciliação e qualidade
+├── analytics/              # processamento opcional em PySpark
+├── examples/               # fixtures e lotes de exemplo
+├── loadtest/               # roteiro de carga k6
+├── postman/                # coleção de requisições
+├── docs/                   # arquitetura, roadmap, runbook e evidências
+├── .github/workflows/      # SQLite em Windows e Linux, PostgreSQL em Linux
+└── compose.yaml · Dockerfile · pyproject.toml · .env.example · CHANGELOG.md · LICENSE
 ```
+
+Não versionado (ver [`.gitignore`](.gitignore)): `.env`, bancos locais (`*.db`, `*.sqlite*`), `artifacts/` e `exports/`, `docs/archive/`, cobertura, caches Python e ambientes virtuais.
 
 ## 📚 Documentação
 
